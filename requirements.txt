@@ -1,0 +1,4 @@
+yfinance
+pyTelegramBotAPI
+flask
+pandas
